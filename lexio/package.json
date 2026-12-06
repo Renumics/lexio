@@ -36,7 +36,7 @@
     "@microsoft/fetch-event-source": "^2.0.1",
     "@react-hook/resize-observer": "^2.0.2",
     "comlink": "^4.4.2",
-    "dompurify": "^3.4.17",
+    "dompurify": "^3.5.0",
     "jotai": "^2.15.0",
     "lucide-react": "^0.525.0",
     "react-hotkeys-hook": "^4.6.2",
