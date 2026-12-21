@@ -1448,7 +1448,7 @@ wheels = [
 
 [[package]]
 name = "lexio"
-version = "0.2.0"
+version = "0.2.1"
 source = { editable = "../../../python/lexio" }
 dependencies = [
     { name = "pydantic" },
