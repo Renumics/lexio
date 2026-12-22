@@ -64,10 +64,11 @@ uv venv
 
 3. Install dependencies:
 ```bash
-pip install -e ../../../python/lexio -e .
-# or
 uv sync --locked
 ```
+
+Use uv so ChromaDB loads the patched `meteorjson` compatibility module.
+A direct `pip install -e .` ignores the uv exclusion and also installs the vulnerable `orjson` distribution.
 
 4. Create a `.env` file with your OpenAI API key:
 ```bash
@@ -78,14 +79,14 @@ echo "OPENAI_API_KEY=your-api-key-here" > .env
 
 6. Index the documents:
 ```bash
-index-files # with the pip environment activated
+index-files # with .venv activated
 # or
 uv run --locked index-files
 ```
 
 7. Start the backend server:
 ```bash
-run-server # with the pip environment activated
+run-server # with .venv activated
 # or
 uv run --locked run-server
 ```
@@ -177,7 +178,7 @@ Open http://localhost:5173 in your browser.
 ## Requirements
 
 - Make (optional)
-- Python 3.12 or higher
+- Python 3.12 or higher and uv
 - Node.js 24.22.2
 - OpenAI API key
 - Modern web browser with SSE support

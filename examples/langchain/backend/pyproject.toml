@@ -8,12 +8,15 @@ dependencies = [
     "fastapi>=0.109.0",
     "uvicorn>=0.27.0",
     "langchain>=0.3.0,<1.4",
-    "langchain-openai>=0.3.0,<0.4",
+    "langchain-core>=1.4.6,<2",
+    "langchain-openai>=1.1.14,<2",
+    "langchain-text-splitters>=1.1.2,<2",
     "langchain-community>=0.3.0,<0.4",
     "python-multipart>=0.0.6",
     "python-dotenv>=1.0.0",
     "sse-starlette>=1.8.2",
     "chromadb>=0.6.3",
+    "meteorjson[orjson]>=3.13.0,<4",
     "pypdf>=3.17.4",
     "tiktoken>=0.5.2",
     "langchain-chroma>=0.1.0,<0.3",
@@ -74,3 +77,6 @@ lexio = { path = "../../../python/lexio", editable = true }
 [tool.uv]
 python-preference = "system"
 exclude-newer = "3 days"
+# meteorjson[orjson] supplies ChromaDB's import without the vulnerable wheel.
+# Recheck https://github.com/chroma-core/chroma/pull/8076 before support ends on 2027-05-31.
+exclude-dependencies = ["orjson"]
