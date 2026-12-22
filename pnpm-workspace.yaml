@@ -8,11 +8,12 @@ minimumReleaseAge: 4320
 # Preserve compatibility and security fixes for transitive dependencies.
 # uuid 11 supports the CommonJS consumers in Storybook and ExcelJS.
 overrides:
+  '@joshwooding/vite-plugin-react-docgen-typescript@0.5.0>glob': '^14.0.2'
   '@microsoft/api-extractor>minimatch': '>=10.2.3'
   '@storybook/addon-actions>uuid': '^11.1.1'
+  'exceljs@4.4.0>unzipper': '^0.12.5'
   'exceljs>uuid': '^11.1.1'
   'refractor>prismjs': '^1.30.0'
-  '@typescript-eslint/typescript-estree>minimatch': '9.0.9'
   '@tailwindcss/typography>postcss-selector-parser': '6.1.6'
 
 allowBuilds:
